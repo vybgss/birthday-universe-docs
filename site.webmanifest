@@ -1,0 +1,14 @@
+{
+  "name": "Happy Birthday, Universe!",
+  "short_name": "HBD Universe",
+  "description": "An idle birthday game for iPhone and iPad: the Universe turns 13.8 billion, and you blow out the 13.8 billion candles on its cake with ever more absurd blowers. Free, with no ads and no in-app purchases.",
+  "start_url": "marketing.html",
+  "scope": "./",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#120D2B",
+  "background_color": "#120D2B",
+  "display": "browser"
+}
