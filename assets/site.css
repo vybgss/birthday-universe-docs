@@ -45,7 +45,6 @@
   --mint-ink: #11694b;
   --header: rgba(255, 246, 232, 0.88);
   --btn-soft: #ffffff;
-  --soon-line: rgba(59, 42, 74, 0.55);
   --title-shadow: 0 3px 0 rgba(255, 201, 74, 0.55);
   --tint-pink: rgba(255, 111, 168, 0.16);
   --tint-gold: rgba(255, 201, 74, 0.28);
@@ -86,7 +85,6 @@
     --mint-ink: var(--mint);
     --header: rgba(18, 13, 43, 0.84);
     --btn-soft: var(--c-panel-raised);
-    --soon-line: rgba(255, 201, 74, 0.6);
     --title-shadow: 0 4px 0 var(--c-ink);
     --tint-pink: rgba(255, 111, 168, 0.18);
     --tint-gold: rgba(255, 201, 74, 0.16);
@@ -597,29 +595,6 @@ p {
 
 .center .actions {
   justify-content: center;
-}
-
-/* Not on the App Store yet: a dashed note, not a button. */
-.soon {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 11px 20px;
-  margin-bottom: 4px;
-  border: 2px dashed var(--soon-line);
-  border-radius: 16px;
-  background: var(--tint-gold);
-  color: var(--heading);
-  font-size: 17px;
-  font-weight: 900;
-  line-height: 1.2;
-}
-
-.soon svg {
-  width: 20px;
-  height: 20px;
-  flex: none;
-  color: var(--accent);
 }
 
 .meta {
@@ -1319,12 +1294,6 @@ section {
 
 /* On narrow phones the header keeps only the icon; the name stays for screen readers. */
 @media (max-width: 440px) {
-  .soon {
-    gap: 8px;
-    padding-inline: 14px;
-    font-size: 16px;
-  }
-
   .brand-name {
     position: absolute;
     width: 1px;
@@ -1340,8 +1309,7 @@ section {
     padding: 5px 8px;
   }
 
-  .btn,
-  .soon {
+  .btn {
     font-size: 16px;
     padding-inline: 18px;
   }
